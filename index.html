@@ -2,7 +2,23 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<title>Double Pendulum — Chaos Simulation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이중 진자와 카오스 — 초기 각도에 따라 달라지는 궤적</title>
+<meta name="description" content="초기 각도를 조금씩 다르게 설정한 이중 진자의 움직임을 비교해 보세요. 재생 속도와 잔상을 조절하며 작은 차이가 시간이 지나면서 전혀 다른 궤적으로 이어지는 모습을 볼 수 있습니다.">
+<link rel="canonical" href="https://nalm.github.io/double-pendulum/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="nalm">
+<meta property="og:title" content="이중 진자와 카오스 — 초기 각도에 따라 달라지는 궤적">
+<meta property="og:description" content="초기 각도를 조금씩 다르게 설정한 이중 진자의 움직임을 비교해 보세요. 재생 속도와 잔상을 조절하며 작은 차이가 시간이 지나면서 전혀 다른 궤적으로 이어지는 모습을 볼 수 있습니다.">
+<meta property="og:url" content="https://nalm.github.io/double-pendulum/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="이중 진자와 카오스 — 초기 각도에 따라 달라지는 궤적">
+<meta name="twitter:description" content="초기 각도를 조금씩 다르게 설정한 이중 진자의 움직임을 비교해 보세요. 재생 속도와 잔상을 조절하며 작은 차이가 시간이 지나면서 전혀 다른 궤적으로 이어지는 모습을 볼 수 있습니다.">
+<meta property="og:image" content="https://www.nalm.info/assets/work-og/double-pendulum.png">
+<meta property="og:image:alt" content="이중 진자와 카오스 — 초기 각도에 따라 달라지는 궤적">
+<meta name="twitter:image" content="https://www.nalm.info/assets/work-og/double-pendulum.png">
+<meta name="twitter:image:alt" content="이중 진자와 카오스 — 초기 각도에 따라 달라지는 궤적">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -56,6 +72,9 @@
     color: #444;
     margin-top: 8px;
     text-align: center;
+  }
+  @media (max-width: 680px) {
+    body > p, .info, .controls { max-width: calc(100% - 32px); text-align: center; }
   }
 </style>
 </head>
